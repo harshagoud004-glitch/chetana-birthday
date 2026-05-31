@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Happy Birthday Chetana</title>
+
+<style>
+
+body{
+background:black;
+color:#00ff00;
+font-family:Consolas,monospace;
+padding:30px;
+font-size:24px;
+}
+
+img{
+width:250px;
+border-radius:15px;
+margin-top:20px;
+}
+
+#typing{
+white-space:pre-line;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h2>Birthday Terminal</h2>
+
+<div id="typing"></div>
+
+<img src="chetana.jpg">
+
+<script>
+
+const text = `
+> Initializing Birthday Protocol...
+
+Loading Happiness ███████ 100%
+
+Loading Dreams ███████ 100%
+
+User Detected: CHETANA
+
+Age: 18
+
+Status: Amazing Sister
+
+✨ HAPPY 18TH BIRTHDAY CHETANA ✨
+
+May all your dreams come true ❤️
+`;
+
+let i=0;
+
+function type(){
+if(i<text.length){
+document.getElementById("typing").innerHTML+=text.charAt(i);
+i++;
+setTimeout(type,40);
+}
+}
+
+type();
+
+</script>
+
+</body>
+</html>
